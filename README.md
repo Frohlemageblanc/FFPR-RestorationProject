@@ -5,6 +5,9 @@
 
 A fan project that adds the content of the GBA, PSP, DS and 3D editions to the **Final Fantasy Pixel Remasters** on Steam, plus War of the Lions for **Final Fantasy Tactics: The Ivalice Chronicles**. One launcher, a legitimate Steam copy of each game required, and nothing is switched on until you choose it.
 
+> [!WARNING]
+> **This is a pre-release.** On Final Fantasy VI, version 1.5.16 removes BepInEx and its mods without keeping a copy. If you use them, back them up first, or wait for 1.5.17.
+
 ## What comes back
 
 <table>
