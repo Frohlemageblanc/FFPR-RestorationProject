@@ -6,7 +6,7 @@
 A fan project that adds the content of the GBA, PSP, DS and 3D editions to the **Final Fantasy Pixel Remasters** on Steam, plus War of the Lions for **Final Fantasy Tactics: The Ivalice Chronicles**. One launcher, a legitimate Steam copy of each game required, and nothing is switched on until you choose it.
 
 > [!WARNING]
-> **This is a pre-release.** On Final Fantasy VI, version 1.5.16 removes BepInEx and its mods without keeping a copy. If you use them, back them up first, or wait for 1.5.17.
+> **This is a pre-release.**
 
 ## What comes back
 
@@ -27,7 +27,7 @@ A fan project that adds the content of the GBA, PSP, DS and 3D editions to the *
 
 > **The original games are required.** This mod contains no game: you need the Steam version of each **Final Fantasy Pixel Remaster** (I to VI) you want to restore, and **Final Fantasy Tactics: The Ivalice Chronicles** for War of the Lions.
 
-1. Download the `.exe` (about 850 MB) from the [latest release](../../releases). Keep it anywhere **except** inside a game folder.
+1. Download the `.exe` (about 350 MB) from the [latest release](../../releases). Keep it anywhere **except** inside a game folder.
 2. Close your games and run it. Windows may warn you because the program is not signed: *More info*, then *Run anyway*.
 3. Confirm your game folders, pick a game, then **Install**.
 4. Tick the content you want, and play through Steam.
