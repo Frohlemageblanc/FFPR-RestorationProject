@@ -1,7 +1,7 @@
 <p align="center"><img src="images/logo.png" width="560" alt="Final Fantasy Pixel Remaster: Restoration Project"></p>
 
 <p align="center"><b>The Pixel Remasters left some chapters behind. This brings them back.</b><br>
-<a href="../../releases/latest">Download</a> · <a href="#install">Install</a> · <a href="README.fr.md">Français</a></p>
+<a href="../../releases">Download</a> · <a href="#install">Install</a> · <a href="README.fr.md">Français</a></p>
 
 A fan project that adds the content of the GBA, PSP, DS and 3D editions to the **Final Fantasy Pixel Remasters** on Steam, plus War of the Lions for **Final Fantasy Tactics: The Ivalice Chronicles**. One launcher, a legitimate Steam copy of each game required, and nothing is switched on until you choose it.
 
@@ -24,7 +24,7 @@ A fan project that adds the content of the GBA, PSP, DS and 3D editions to the *
 
 > **The original games are required.** This mod contains no game: you need the Steam version of each **Final Fantasy Pixel Remaster** (I to VI) you want to restore, and **Final Fantasy Tactics: The Ivalice Chronicles** for War of the Lions.
 
-1. Download the `.exe` (about 850 MB) from the [latest release](../../releases/latest). Keep it anywhere **except** inside a game folder.
+1. Download the `.exe` (about 850 MB) from the [latest release](../../releases). Keep it anywhere **except** inside a game folder.
 2. Close your games and run it. Windows may warn you because the program is not signed: *More info*, then *Run anyway*.
 3. Confirm your game folders, pick a game, then **Install**.
 4. Tick the content you want, and play through Steam.
