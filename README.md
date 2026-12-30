@@ -3,7 +3,7 @@
 <p align="center"><b>The Pixel Remasters left some chapters behind. This brings them back.</b><br>
 <a href="../../releases/latest">Download</a> · <a href="#install">Install</a> · <a href="README.fr.md">Français</a></p>
 
-A fan project that adds the content of the GBA, PSP, DS and 3D editions to the **Final Fantasy Pixel Remasters** on Steam, plus War of the Lions for **Final Fantasy Tactics: The Ivalice Chronicles**. One launcher, no ROM needed, and nothing is switched on until you choose it.
+A fan project that adds the content of the GBA, PSP, DS and 3D editions to the **Final Fantasy Pixel Remasters** on Steam, plus War of the Lions for **Final Fantasy Tactics: The Ivalice Chronicles**. One launcher, a legitimate Steam copy of each game required, and nothing is switched on until you choose it.
 
 ## What comes back
 
